@@ -1,0 +1,15 @@
+# Özel Fotoğraflar Klasörü (Bunu sakın yükleme)
+fotograflar/
+
+# Python Derleme Dosyaları (Gereksiz kalabalık)
+__pycache__/
+*.pyc
+
+# Sanal Ortam (Başkası kendi kurmalı)
+.venv/
+venv/
+
+# Oluşturduğun EXE ve dağıtım dosyaları (GitHub'a exe yüklenmez, kaynak kod yüklenir)
+dist/
+build/
+*.spec
